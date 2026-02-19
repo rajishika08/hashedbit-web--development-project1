@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+
+/* Header */
+.header {
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+.social a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+/* Menu */
+.menu {
+    background-color: #0d6efd;
+    padding: 10px;
+    text-align: center;
+}
+
+.menu a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Layout */
+.main {
+    display: flex;
+    padding: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 25%;
+    background: #f1f1f1;
+    padding: 20px;
+}
+
+/* Content */
+.content {
+    width: 75%;
+    display: flex;
+    gap: 20px;
+    padding-left: 20px;
+}
+
+/* Boxes */
+.box {
+    width: 33%;
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.box img {
+    width: 100%;
+    height: 150px;
+    margin: 10px 0;
+}
+
+/* Footer */
+.footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
